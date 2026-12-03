@@ -1,0 +1,74 @@
+코리의 공부 대모험 — GitHub Pages + Supabase 버전
+==================================================
+이 버전은 Node.js 설치가 필요 없습니다. 이전 Node용 ZIP과 섞지 마세요.
+
+압축을 풀면:
+  UPLOAD-TO-GITHUB/     이 폴더 안의 파일과 assets 폴더만 GitHub 저장소에 복사
+  SUPABASE-SETUP.sql    Supabase SQL Editor에서 실행 (GitHub 업로드 금지)
+  ADMIN-SETUP.sql       관리자 권한 설정 (선택, GitHub 업로드 금지)
+  START-HERE.txt        이 안내서
+  TEST-RESULTS.txt      테스트 및 제한 사항
+
+1. Supabase 준비 (https://supabase.com/dashboard)
+   - 새 프로젝트 생성. 한문 게임과 별도 프로젝트를 권장합니다.
+   - SQL Editor > New query. SUPABASE-SETUP.sql을 메모장 또는 VS Code에서 열고
+     Ctrl+A, Ctrl+C 후 SQL Editor에 붙여넣고 Run. 성공 메시지를 확인하세요.
+   - Dashboard의 Connect 또는 Project Settings > API Keys에서 Project URL과
+     Publishable key(또는 legacy anon public key)를 복사합니다.
+   - UPLOAD-TO-GITHUB/config.js를 메모장으로 열고 따옴표 안의 두 값만 교체합니다.
+     저장할 때 파일 이름이 config.js.txt가 되지 않게 Ctrl+S로 저장하세요.
+     service_role/secret key, DB 비밀번호, connection string은 사용하지 않습니다.
+
+2. GitHub Desktop (이미 만든 cori-study 저장소를 사용 가능)
+   - Current repository에서 cori-study 선택, Show in Explorer 클릭.
+   - 기존 Node용 파일을 복사했다면 그것만 제거하세요(.git 폴더는 삭제 금지).
+   - 압축을 푼 UPLOAD-TO-GITHUB 폴더 안으로 들어가서 Ctrl+A, Ctrl+C.
+   - Show in Explorer로 열린 저장소 폴더에 Ctrl+V.
+   - 저장소 최상위에 index.html, app.mjs, engine.mjs, cloud.mjs, config.js,
+     style.css, catalog.json, .nojekyll, assets 폴더가 직접 있어야 합니다.
+     UPLOAD-TO-GITHUB 폴더 자체를 넣거나 SQL 파일을 올리지 마세요.
+   - Desktop의 Changes에 파일이 표시되면 Summary: GitHub version
+     Commit to main -> Publish repository(이미 공개했으면 Push origin).
+   - 무료 GitHub Pages는 public 저장소를 사용합니다. 코드와 캐릭터 이미지가 공개됨을
+     이해하고 진행하세요. 학습 자료 SQL과 개인 기록, 관리자 계정 정보는 올리지 않습니다.
+
+3. GitHub Pages
+   - github.com에서 cori-study 저장소 > Settings > Pages.
+   - Source: Deploy from a branch / Branch: main / Folder: /(root) / Save.
+   - 배포가 성공하면 Visit site 또는 표시된 링크를 확인합니다.
+     예: https://GITHUB-ID.github.io/cori-study/
+   - 업로드 후 GitHub Actions에서 배포가 실패하지 않았는지 확인하세요.
+
+4. 회원가입 및 사용
+   - Supabase Authentication > URL Configuration에서 Site URL을 위 GitHub Pages 주소로 설정.
+     Redirect URLs에도 같은 주소(마지막 / 포함)를 등록하세요.
+   - Authentication의 Email provider가 켜져 있어야 합니다. 이메일 인증은 기본적으로 유지.
+   - 게임에서 실제 이메일과 비밀번호를 사용해 회원가입하고 인증 메일을 확인하세요.
+     메일을 보낼 수 없는 경우 Dashboard Authentication > Users에서 관리자가 직접 계정을 생성할 수 있습니다.
+   - 같은 이메일로 PC와 휴대폰에서 로그인하면 계정별 기록을 불러옵니다.
+   - 가족용으로만 사용하려면 필요한 계정을 모두 생성한 뒤 Authentication의 신규 가입 허용을 끄는 것을 권장합니다.
+
+5. 관리자 (필요한 경우)
+   - Supabase Authentication > Users > Add user에서 별도 관리자 이메일과 비밀번호로 계정 생성.
+   - ADMIN-SETUP.sql의 YOUR-ADMIN-EMAIL@example.com을 실제 관리자 이메일로 바꾼 후 SQL Editor에서 실행.
+     관리자 이메일이 결과에 표시되는지 확인합니다.
+   - 게임 로그인 하단 관리자 버튼 -> 관리자 이메일 및 설정한 비밀번호 입력.
+     기존 6자리 공통 PIN은 공개 웹사이트에 적합하지 않아 별도 관리자 인증으로 변경했습니다.
+     추측하기 어려운 고유 비밀번호를 권장합니다.
+
+6. 업데이트
+   - 저장소 안에서 변경된 파일을 교체 -> Commit to main -> Push origin.
+   - 관리자 화면의 학습 내용 변경은 DB에 저장되므로 GitHub 재업로드가 필요 없습니다.
+
+문제 해결
+   - 로그인 화면에 Supabase 연결 설정 필요: config.js의 두 값 확인 및 Push origin.
+   - 404: index.html이 저장소 최상위인지, Pages의 main / root 설정 확인.
+   - RPC not found: SUPABASE-SETUP.sql의 실행 성공 여부 확인.
+   - Email not confirmed: 인증 이메일 또는 Dashboard의 계정 확인.
+   - 관리자 권한 없음: ADMIN-SETUP.sql에서 실제 이메일을 정확하게 지정했는지 확인.
+   - 저장 대기: 인터넷 복구 후 다시 저장. 다른 기기에서 동시에 공부하면 기록 충돌 가능.
+   - 기존 Node/SQLite 사용자 기록은 자동 이관되지 않습니다. 신규 계정으로 시작합니다.
+
+검증 범위: 기존 학습 엔진/이미지 및 UI를 이식했으며 실제 Supabase 프로젝트는 아직 연결하지 않았습니다.
+SQL 실행 및 실제 모바일(안드로이드/iOS) 테스트는 배포 후 확인이 필요합니다.
+학습 자료의 필기 오류·교과서 누락 검토는 이전 버전과 동일하게 남아 있습니다.
