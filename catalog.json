@@ -1,1 +1,450 @@
-[{"id": "d01", "name": "기본 코리", "tier": 0, "icon": "♥", "color": "#e89aaa", "style": 0}, {"id": "d02", "name": "리본 코리", "tier": 0, "icon": "🎀", "color": "#a9cbb0", "style": 1}, {"id": "d03", "name": "잠옷 코리", "tier": 0, "icon": "🌙", "color": "#f5d58e", "style": 2}, {"id": "d04", "name": "교복 코리", "tier": 0, "icon": "📚", "color": "#a8c5e4", "style": 3}, {"id": "d05", "name": "오리 코리", "tier": 0, "icon": "🐥", "color": "#c3b1e1", "style": 4}, {"id": "d06", "name": "개구리 코리", "tier": 0, "icon": "🐸", "color": "#edba9a", "style": 5}, {"id": "d07", "name": "토끼 코리", "tier": 0, "icon": "🐰", "color": "#b7d7d5", "style": 0}, {"id": "d08", "name": "곰돌이 코리", "tier": 0, "icon": "🧸", "color": "#e89aaa", "style": 1}, {"id": "d09", "name": "상어 코리", "tier": 0, "icon": "🦈", "color": "#a9cbb0", "style": 2}, {"id": "d10", "name": "병아리 코리", "tier": 0, "icon": "🐣", "color": "#f5d58e", "style": 3}, {"id": "d11", "name": "수박 코리", "tier": 0, "icon": "🍉", "color": "#a8c5e4", "style": 4}, {"id": "d12", "name": "당근 코리", "tier": 0, "icon": "🥕", "color": "#c3b1e1", "style": 5}, {"id": "d13", "name": "사과 코리", "tier": 0, "icon": "🍎", "color": "#edba9a", "style": 0}, {"id": "d14", "name": "식빵 코리", "tier": 0, "icon": "🍞", "color": "#b7d7d5", "style": 1}, {"id": "d15", "name": "우비 코리", "tier": 0, "icon": "☔", "color": "#e89aaa", "style": 2}, {"id": "d16", "name": "목도리 코리", "tier": 0, "icon": "🧣", "color": "#a9cbb0", "style": 3}, {"id": "d17", "name": "산타 코리", "tier": 0, "icon": "🎅", "color": "#f5d58e", "style": 4}, {"id": "d18", "name": "요리사 코리", "tier": 0, "icon": "🍳", "color": "#a8c5e4", "style": 5}, {"id": "d19", "name": "건설 노동자 코리", "tier": 0, "icon": "⛑️", "color": "#c3b1e1", "style": 0}, {"id": "d20", "name": "운동복 코리", "tier": 0, "icon": "🎾", "color": "#edba9a", "style": 1}, {"id": "d21", "name": "딸기 코리", "tier": 1, "icon": "🍓", "color": "#f5d58e", "style": 0}, {"id": "d22", "name": "복숭아 코리", "tier": 1, "icon": "🍑", "color": "#a8c5e4", "style": 1}, {"id": "d23", "name": "벚꽃 코리", "tier": 1, "icon": "🌸", "color": "#c3b1e1", "style": 2}, {"id": "d24", "name": "한복 코리", "tier": 1, "icon": "🌺", "color": "#edba9a", "style": 3}, {"id": "d25", "name": "기모노 코리", "tier": 1, "icon": "🌸", "color": "#b7d7d5", "style": 4}, {"id": "d26", "name": "탐정 코리", "tier": 1, "icon": "🔎", "color": "#e89aaa", "style": 5}, {"id": "d27", "name": "화가 코리", "tier": 1, "icon": "🎨", "color": "#a9cbb0", "style": 0}, {"id": "d28", "name": "간호사 코리", "tier": 1, "icon": "✚", "color": "#f5d58e", "style": 1}, {"id": "d29", "name": "우주 비행사 코리", "tier": 1, "icon": "🚀", "color": "#a8c5e4", "style": 2}, {"id": "d30", "name": "경찰 코리", "tier": 1, "icon": "⭐", "color": "#c3b1e1", "style": 3}, {"id": "d31", "name": "발레리나 코리", "tier": 1, "icon": "🩰", "color": "#edba9a", "style": 4}, {"id": "d32", "name": "인어 코리", "tier": 1, "icon": "🐚", "color": "#b7d7d5", "style": 5}, {"id": "d33", "name": "해적 코리", "tier": 1, "icon": "🏴‍☠️", "color": "#e89aaa", "style": 0}, {"id": "d34", "name": "판다 코리", "tier": 1, "icon": "🐼", "color": "#a9cbb0", "style": 1}, {"id": "d35", "name": "마법사 코리", "tier": 2, "icon": "🔮", "color": "#c3b1e1", "style": 0}, {"id": "d36", "name": "왕자 코리", "tier": 2, "icon": "👑", "color": "#edba9a", "style": 1}, {"id": "d37", "name": "공주 코리", "tier": 2, "icon": "👑", "color": "#b7d7d5", "style": 2}, {"id": "d38", "name": "용 기사 코리", "tier": 2, "icon": "🐉", "color": "#e89aaa", "style": 3}, {"id": "d39", "name": "유니콘 코리", "tier": 2, "icon": "🦄", "color": "#a9cbb0", "style": 4}, {"id": "d40", "name": "구미호 코리", "tier": 2, "icon": "🦊", "color": "#f5d58e", "style": 5}, {"id": "d41", "name": "눈의 여왕 코리", "tier": 2, "icon": "❄️", "color": "#a8c5e4", "style": 0}, {"id": "d42", "name": "별빛 코리", "tier": 2, "icon": "⭐", "color": "#c3b1e1", "style": 1}, {"id": "d43", "name": "숲의 요정 코리", "tier": 2, "icon": "🌿", "color": "#edba9a", "style": 2}, {"id": "d44", "name": "명화 속 코리", "tier": 2, "icon": "🖼️", "color": "#b7d7d5", "style": 3}, {"id": "d45", "name": "천사 코리", "tier": 3, "icon": "🪽", "color": "#b7d7d5", "style": 0}, {"id": "d46", "name": "황금 왕관 코리", "tier": 3, "icon": "👑", "color": "#e89aaa", "style": 1}, {"id": "d47", "name": "오로라 코리", "tier": 3, "icon": "🌈", "color": "#a9cbb0", "style": 2}, {"id": "d48", "name": "은하수 코리", "tier": 3, "icon": "🌌", "color": "#f5d58e", "style": 3}, {"id": "d49", "name": "달빛 요정 코리", "tier": 4, "icon": "🌙", "color": "#a9cbb0", "style": 0}, {"id": "d50", "name": "우주를 창조한 코리", "tier": 4, "icon": "🌌", "color": "#f5d58e", "style": 1}, {"id": "x0", "name": "코리 똥", "tier": 5, "icon": "💩", "color": "#e5d6c6", "style": 0}, {"id": "x1", "name": "세븐일레븐 무료 입장권", "tier": 5, "icon": "🎫", "color": "#e5d6c6", "style": 0}, {"id": "x2", "name": "언니의 응원^^", "tier": 5, "icon": "💌", "color": "#e5d6c6", "style": 0}]
+[
+  {
+    "id": "d01",
+    "name": "기본 코리",
+    "tier": 0,
+    "icon": "♥",
+    "color": "#e89aaa",
+    "style": 0
+  },
+  {
+    "id": "d02",
+    "name": "리본 코리",
+    "tier": 0,
+    "icon": "🎀",
+    "color": "#a9cbb0",
+    "style": 1
+  },
+  {
+    "id": "d03",
+    "name": "잠옷 코리",
+    "tier": 0,
+    "icon": "🌙",
+    "color": "#f5d58e",
+    "style": 2
+  },
+  {
+    "id": "d04",
+    "name": "교복 코리",
+    "tier": 0,
+    "icon": "📚",
+    "color": "#a8c5e4",
+    "style": 3
+  },
+  {
+    "id": "d05",
+    "name": "오리 코리",
+    "tier": 0,
+    "icon": "🐥",
+    "color": "#c3b1e1",
+    "style": 4
+  },
+  {
+    "id": "d06",
+    "name": "개구리 코리",
+    "tier": 0,
+    "icon": "🐸",
+    "color": "#edba9a",
+    "style": 5
+  },
+  {
+    "id": "d07",
+    "name": "토끼 코리",
+    "tier": 0,
+    "icon": "🐰",
+    "color": "#b7d7d5",
+    "style": 0
+  },
+  {
+    "id": "d08",
+    "name": "곰돌이 코리",
+    "tier": 0,
+    "icon": "🧸",
+    "color": "#e89aaa",
+    "style": 1
+  },
+  {
+    "id": "d09",
+    "name": "상어 코리",
+    "tier": 0,
+    "icon": "🦈",
+    "color": "#a9cbb0",
+    "style": 2
+  },
+  {
+    "id": "d10",
+    "name": "병아리 코리",
+    "tier": 0,
+    "icon": "🐣",
+    "color": "#f5d58e",
+    "style": 3
+  },
+  {
+    "id": "d11",
+    "name": "수박 코리",
+    "tier": 0,
+    "icon": "🍉",
+    "color": "#a8c5e4",
+    "style": 4
+  },
+  {
+    "id": "d12",
+    "name": "당근 코리",
+    "tier": 0,
+    "icon": "🥕",
+    "color": "#c3b1e1",
+    "style": 5
+  },
+  {
+    "id": "d13",
+    "name": "사과 코리",
+    "tier": 0,
+    "icon": "🍎",
+    "color": "#edba9a",
+    "style": 0
+  },
+  {
+    "id": "d14",
+    "name": "식빵 코리",
+    "tier": 0,
+    "icon": "🍞",
+    "color": "#b7d7d5",
+    "style": 1
+  },
+  {
+    "id": "d15",
+    "name": "우비 코리",
+    "tier": 0,
+    "icon": "☔",
+    "color": "#e89aaa",
+    "style": 2
+  },
+  {
+    "id": "d16",
+    "name": "목도리 코리",
+    "tier": 0,
+    "icon": "🧣",
+    "color": "#a9cbb0",
+    "style": 3
+  },
+  {
+    "id": "d17",
+    "name": "산타 코리",
+    "tier": 0,
+    "icon": "🎅",
+    "color": "#f5d58e",
+    "style": 4
+  },
+  {
+    "id": "d18",
+    "name": "요리사 코리",
+    "tier": 0,
+    "icon": "🍳",
+    "color": "#a8c5e4",
+    "style": 5
+  },
+  {
+    "id": "d19",
+    "name": "건설 노동자 코리",
+    "tier": 0,
+    "icon": "⛑️",
+    "color": "#c3b1e1",
+    "style": 0
+  },
+  {
+    "id": "d20",
+    "name": "운동복 코리",
+    "tier": 0,
+    "icon": "🎾",
+    "color": "#edba9a",
+    "style": 1
+  },
+  {
+    "id": "d21",
+    "name": "딸기 코리",
+    "tier": 1,
+    "icon": "🍓",
+    "color": "#f5d58e",
+    "style": 0
+  },
+  {
+    "id": "d22",
+    "name": "복숭아 코리",
+    "tier": 1,
+    "icon": "🍑",
+    "color": "#a8c5e4",
+    "style": 1
+  },
+  {
+    "id": "d23",
+    "name": "벚꽃 코리",
+    "tier": 1,
+    "icon": "🌸",
+    "color": "#c3b1e1",
+    "style": 2
+  },
+  {
+    "id": "d24",
+    "name": "한복 코리",
+    "tier": 1,
+    "icon": "🌺",
+    "color": "#edba9a",
+    "style": 3
+  },
+  {
+    "id": "d25",
+    "name": "기모노 코리",
+    "tier": 1,
+    "icon": "🌸",
+    "color": "#b7d7d5",
+    "style": 4
+  },
+  {
+    "id": "d26",
+    "name": "탐정 코리",
+    "tier": 1,
+    "icon": "🔎",
+    "color": "#e89aaa",
+    "style": 5
+  },
+  {
+    "id": "d27",
+    "name": "화가 코리",
+    "tier": 1,
+    "icon": "🎨",
+    "color": "#a9cbb0",
+    "style": 0
+  },
+  {
+    "id": "d28",
+    "name": "간호사 코리",
+    "tier": 1,
+    "icon": "✚",
+    "color": "#f5d58e",
+    "style": 1
+  },
+  {
+    "id": "d29",
+    "name": "우주 비행사 코리",
+    "tier": 1,
+    "icon": "🚀",
+    "color": "#a8c5e4",
+    "style": 2
+  },
+  {
+    "id": "d30",
+    "name": "경찰 코리",
+    "tier": 1,
+    "icon": "⭐",
+    "color": "#c3b1e1",
+    "style": 3
+  },
+  {
+    "id": "d31",
+    "name": "발레리나 코리",
+    "tier": 1,
+    "icon": "🩰",
+    "color": "#edba9a",
+    "style": 4
+  },
+  {
+    "id": "d32",
+    "name": "인어 코리",
+    "tier": 1,
+    "icon": "🐚",
+    "color": "#b7d7d5",
+    "style": 5
+  },
+  {
+    "id": "d33",
+    "name": "해적 코리",
+    "tier": 1,
+    "icon": "🏴‍☠️",
+    "color": "#e89aaa",
+    "style": 0
+  },
+  {
+    "id": "d34",
+    "name": "판다 코리",
+    "tier": 1,
+    "icon": "🐼",
+    "color": "#a9cbb0",
+    "style": 1
+  },
+  {
+    "id": "d35",
+    "name": "마법사 코리",
+    "tier": 2,
+    "icon": "🔮",
+    "color": "#c3b1e1",
+    "style": 0
+  },
+  {
+    "id": "d36",
+    "name": "왕자 코리",
+    "tier": 2,
+    "icon": "👑",
+    "color": "#edba9a",
+    "style": 1
+  },
+  {
+    "id": "d37",
+    "name": "공주 코리",
+    "tier": 2,
+    "icon": "👑",
+    "color": "#b7d7d5",
+    "style": 2
+  },
+  {
+    "id": "d38",
+    "name": "용 기사 코리",
+    "tier": 2,
+    "icon": "🐉",
+    "color": "#e89aaa",
+    "style": 3
+  },
+  {
+    "id": "d39",
+    "name": "유니콘 코리",
+    "tier": 2,
+    "icon": "🦄",
+    "color": "#a9cbb0",
+    "style": 4
+  },
+  {
+    "id": "d40",
+    "name": "구미호 코리",
+    "tier": 2,
+    "icon": "🦊",
+    "color": "#f5d58e",
+    "style": 5
+  },
+  {
+    "id": "d41",
+    "name": "눈의 여왕 코리",
+    "tier": 2,
+    "icon": "❄️",
+    "color": "#a8c5e4",
+    "style": 0
+  },
+  {
+    "id": "d42",
+    "name": "별빛 코리",
+    "tier": 2,
+    "icon": "⭐",
+    "color": "#c3b1e1",
+    "style": 1
+  },
+  {
+    "id": "d43",
+    "name": "숲의 요정 코리",
+    "tier": 2,
+    "icon": "🌿",
+    "color": "#edba9a",
+    "style": 2
+  },
+  {
+    "id": "d44",
+    "name": "명화 속 코리",
+    "tier": 2,
+    "icon": "🖼️",
+    "color": "#b7d7d5",
+    "style": 3
+  },
+  {
+    "id": "d45",
+    "name": "천사 코리",
+    "tier": 3,
+    "icon": "🪽",
+    "color": "#b7d7d5",
+    "style": 0
+  },
+  {
+    "id": "d46",
+    "name": "황금 왕관 코리",
+    "tier": 3,
+    "icon": "👑",
+    "color": "#e89aaa",
+    "style": 1
+  },
+  {
+    "id": "d47",
+    "name": "오로라 코리",
+    "tier": 3,
+    "icon": "🌈",
+    "color": "#a9cbb0",
+    "style": 2
+  },
+  {
+    "id": "d48",
+    "name": "은하수 코리",
+    "tier": 3,
+    "icon": "🌌",
+    "color": "#f5d58e",
+    "style": 3
+  },
+  {
+    "id": "d49",
+    "name": "달빛 요정 코리",
+    "tier": 4,
+    "icon": "🌙",
+    "color": "#a9cbb0",
+    "style": 0
+  },
+  {
+    "id": "d50",
+    "name": "우주를 창조한 코리",
+    "tier": 4,
+    "icon": "🌌",
+    "color": "#f5d58e",
+    "style": 1
+  },
+  {
+    "id": "x0",
+    "name": "코리 똥",
+    "tier": 5,
+    "icon": "💩",
+    "color": "#e5d6c6",
+    "style": 0
+  },
+  {
+    "id": "x1",
+    "name": "세븐일레븐 무료 입장권",
+    "tier": 5,
+    "icon": "🎫",
+    "color": "#e5d6c6",
+    "style": 0
+  },
+  {
+    "id": "x2",
+    "name": "언니의 응원^^",
+    "tier": 5,
+    "icon": "💌",
+    "color": "#e5d6c6",
+    "style": 0
+  },
+  {
+    "id": "x3",
+    "name": "코리가 흘린 고양이 화장실 모래",
+    "tier": 5,
+    "icon": "🪣",
+    "color": "#e5d6c6",
+    "style": 0
+  },
+  {
+    "id": "x4",
+    "name": "언니예쁘다닷컴 접속 가능권",
+    "tier": 5,
+    "icon": "🎟️",
+    "color": "#e5d6c6",
+    "style": 0
+  },
+  {
+    "id": "x5",
+    "name": "코리가 밟고간 올리봉 뱃살",
+    "tier": 5,
+    "icon": "🐾",
+    "color": "#e5d6c6",
+    "style": 0
+  }
+]
